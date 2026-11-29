@@ -20,7 +20,7 @@ pre: " <b> 1.2. </b> "
 | 4 | - Tìm hiểu thông tin xác thực và IAM role<br>&emsp;+ Access key dài hạn và thông tin xác thực tạm thời | 23/09/2026 | 23/09/2026 | [IAM Best Practices](https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html)<br>[IAM Roles](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles.html) |
 | 5 | - Tìm hiểu đặc quyền tối thiểu và explicit deny | 24/09/2026 | 24/09/2026 | [IAM Policy Evaluation](https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_evaluation-logic_policy-eval-denyallow.html) |
 | 6 | - Lập dàn ý Blog 1 về IAM | 25/09/2026 | 25/09/2026 | [IAM Best Practices](https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html) |
-| 7 | - Tham dự sự kiện AWS First Day Cloud (tầng 26 Bitexco) | 26/09/2026 | 26/09/2026 |  |
+| 7 | - Tham dự sự kiện FCAJ Buildrathon 2026 Season 01 (tầng 26 Bitexco) | 26/09/2026 | 26/09/2026 |  |
 
 ### Kết quả đạt được tuần 2:
 
