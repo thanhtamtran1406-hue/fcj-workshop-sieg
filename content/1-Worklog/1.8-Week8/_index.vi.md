@@ -14,12 +14,12 @@ pre: " <b> 1.8. </b> "
 ### Các công việc cần triển khai trong tuần này:
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Tài liệu tham khảo |
 | --- | --- | --- | --- | --- |
-| 2 | - Cùng nhóm hoàn thiện bản chạy local và kiểm thử | 02/11/2026 | 02/11/2026 | [https://github.com/ndthuy21/aurel-restaurant](https://github.com/ndthuy21/aurel-restaurant) |
-| 3 | - Cùng nhóm triển khai AWS<br>&emsp;+ Backend bằng CloudFormation, nạp thực đơn, tạo admin Cognito<br>&emsp;+ Frontend trên Amplify Hosting<br>- Tạo repository và website báo cáo từ template FCAJ, bật GitHub Pages | 03/11/2026 | 03/11/2026 | [https://docs.aws.amazon.com/amplify/latest/userguide/welcome.html](https://docs.aws.amazon.com/amplify/latest/userguide/welcome.html)<br>[https://github.com/thienluhoan/fcj-workshop-template](https://github.com/thienluhoan/fcj-workshop-template)<br>[https://gohugo.io/documentation/](https://gohugo.io/documentation/)<br>[https://docs.github.com/en/pages](https://docs.github.com/en/pages) |
-| 4 | - Cập nhật CORS và biến môi trường, kiểm tra website kết nối backend<br>- Cấu hình website báo cáo (baseURL, ảnh đại diện, ngôn ngữ) | 04/11/2026 | 04/11/2026 | [https://docs.aws.amazon.com/amplify/latest/userguide/welcome.html](https://docs.aws.amazon.com/amplify/latest/userguide/welcome.html)<br>[https://gohugo.io/documentation/](https://gohugo.io/documentation/) |
-| 5 | - Tìm hiểu cấu hình giám sát: access log API, dashboard và 4 alarm CloudWatch | 05/11/2026 | 05/11/2026 | [https://github.com/ndthuy21/aurel-restaurant](https://github.com/ndthuy21/aurel-restaurant) |
-| 6 | - Tìm hiểu dự toán chi phí bằng AWS Pricing Calculator | 06/11/2026 | 06/11/2026 | [https://github.com/ndthuy21/aurel-restaurant](https://github.com/ndthuy21/aurel-restaurant) |
-| 7 | - Thêm 3 event đã tham dự vào website báo cáo (nội dung và ảnh check-in) | 07/11/2026 | 07/11/2026 | [https://hcm-rules.awsfcaj.com/project/content](https://hcm-rules.awsfcaj.com/project/content) |
+| 2 | - Cùng nhóm hoàn thiện bản chạy local và kiểm thử | 02/11/2026 | 02/11/2026 | [AUREL Repository](https://github.com/ndthuy21/aurel-restaurant) |
+| 3 | - Cùng nhóm triển khai AWS<br>&emsp;+ Backend bằng CloudFormation, nạp thực đơn, tạo admin Cognito<br>&emsp;+ Frontend trên Amplify Hosting<br>- Tạo repository và website báo cáo từ template FCAJ, bật GitHub Pages | 03/11/2026 | 03/11/2026 | [AWS Amplify](https://docs.aws.amazon.com/amplify/latest/userguide/welcome.html)<br>[FCAJ Workshop Template](https://github.com/thienluhoan/fcj-workshop-template)<br>[Hugo Documentation](https://gohugo.io/documentation/)<br>[GitHub Pages](https://docs.github.com/en/pages) |
+| 4 | - Cập nhật CORS và biến môi trường, kiểm tra website kết nối backend<br>- Cấu hình website báo cáo (baseURL, ảnh đại diện, ngôn ngữ) | 04/11/2026 | 04/11/2026 | [AWS Amplify](https://docs.aws.amazon.com/amplify/latest/userguide/welcome.html)<br>[Hugo Documentation](https://gohugo.io/documentation/) |
+| 5 | - Tìm hiểu cấu hình giám sát: access log API, dashboard và 4 alarm CloudWatch | 05/11/2026 | 05/11/2026 | [AUREL Repository](https://github.com/ndthuy21/aurel-restaurant) |
+| 6 | - Tìm hiểu dự toán chi phí bằng AWS Pricing Calculator | 06/11/2026 | 06/11/2026 | [AUREL Repository](https://github.com/ndthuy21/aurel-restaurant) |
+| 7 | - Thêm 3 event đã tham dự vào website báo cáo (nội dung và ảnh check-in) | 07/11/2026 | 07/11/2026 | [FCAJ Project Requirements](https://hcm-rules.awsfcaj.com/project/content) |
 
 ### Kết quả đạt được tuần 8:
 
