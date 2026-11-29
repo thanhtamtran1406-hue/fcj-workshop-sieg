@@ -7,13 +7,17 @@ pre: " <b> 7. </b> "
 ---
 
 **1. Impressions of the FCAJ internship program**
-The program is well organized and gave me a practical start with AWS. I reviewed AWS fundamentals, IAM, cost management, CloudTrail and GuardDuty, and I worked with my team to deploy a serverless application. The events, including AWS First Day Cloud, the watch party and the fireside chat with Dr. Werner Vogels, widened my view of cloud and AI.
+
+I found the program useful because it introduced AWS fundamentals and gave me a chance to apply what I learned in a real project. I explored IAM, cost management, CloudTrail and GuardDuty. Working with my team on a serverless application also helped me understand how AWS services can work together in a project. The sharing sessions and events gave me more insight into cloud and AI.
 
 **2. Level of satisfaction**
-Very satisfied (Good).
+
+Satisfied (Good).
 
 **3. Points to improve**
-Announcing the event schedule and the report requirements earlier would help students plan their time.
+
+I think the event schedule and report requirements could be announced earlier so students have more time to plan. The program could also include a few short lab sessions for beginners, helping them get familiar with AWS services before starting the group project.
 
 **4. Would you recommend the program to friends? Why?**
-Yes. The program combines self-study, real events and a team project, so students gain hands-on experience and a portfolio they can show.
+
+Yes. I would recommend it to friends who are interested in Cloud Computing. The program includes self-study materials, sharing sessions and a practical project, giving students a chance to learn new topics and gain hands-on experience.
