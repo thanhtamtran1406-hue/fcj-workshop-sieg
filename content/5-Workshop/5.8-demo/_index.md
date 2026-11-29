@@ -11,12 +11,10 @@ pre: " <b> 5.8. </b> "
 - **Admin page:** <https://main.d2rkhtb7c0k5r7.amplifyapp.com/admin>
 - **Source code:** <https://github.com/ndthuy21/aurel-restaurant>
 
-The admin password is not published in this report; the presenter signs in on their own device. Dish names, prices, brand and address are sample data, so do not enter real customer information when trying the demo.
-
 ### Demo video
 <iframe width="720" height="405" src="https://www.youtube.com/embed/_Dpp0RJAG_w" title="AUREL demo video" allowfullscreen style="max-width:100%; border:0;"></iframe>
 
-[Watch on YouTube](https://www.youtube.com/watch?v=_Dpp0RJAG_w) · Team FantasticFive video "Dự án AWS Nhóm FantasticFive", posted by Huỳnh Trí Nhân on 24/11/2026 (about 4 minutes 21 seconds according to the group's report). It shows the customer pages, the contact and reservation forms, and the admin screen for managing the menu.
+[Watch on YouTube](https://www.youtube.com/watch?v=_Dpp0RJAG_w) · Team FantasticFive video "Dự án AWS Nhóm FantasticFive", posted by Huỳnh Trí Nhân. It demonstrates AUREL guest pages, contact/reservation forms and the menu administration screen.
 
 ### Suggested demo script
 1. Introduce the problem and open the architecture diagram.
