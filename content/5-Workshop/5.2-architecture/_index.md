@@ -6,6 +6,9 @@ chapter: false
 pre: " <b> 5.2. </b> "
 ---
 
+### AUREL architecture diagram
+The diagram shows AUREL as it runs in Singapore (ap-southeast-1): the Next.js site and BFF on Amplify Hosting, API Gateway, Lambda, DynamoDB, S3 media, SES, Cognito and CloudWatch, plus the deployment path from CodeCommit through Amplify Build and CloudFormation/SAM. The numbers 1 to 7 follow the main flow.
+
 <a href="/fcj-workshop-sieg/images/5-Workshop/5.3-Architecture/architecture-en.png" target="_blank"><img src="/fcj-workshop-sieg/images/5-Workshop/5.3-Architecture/architecture-en.png" alt="AUREL website architecture on AWS" style="max-width:100%; width:900px;"></a>
 
 **Visitor flow**
@@ -31,4 +34,16 @@ pre: " <b> 5.2. </b> "
 | slots | date#time | Seat counter with conditional update |
 | limits | hash + time bucket | Request counters with TTL |
 
-**Deployment flow:** a Git push to the main branch of the private CodeCommit repository triggers an Amplify build that publishes the frontend and the BFF. The backend is deployed separately with CloudFormation; a separate S3 bucket holds the Lambda package. CloudWatch collects logs and metrics.
+### Deployment flow
+A Git push to the main branch of CodeCommit triggers an Amplify build that publishes the frontend and the Next.js BFF. The backend and infrastructure are updated separately with the AWS CLI, using SAM/CloudFormation templates. The Artifacts bucket holds the Lambda package and deployment files. The Media bucket serves the files uploaded from the application.
+
+### Development option
+The diagram below is a proposed upgrade, not yet deployed. It keeps the current frontend and media, and adds API protection, more reliable email delivery and better operations.
+
+<a href="/fcj-workshop-sieg/images/5-Workshop/5.3-Architecture/proposed-architecture.png" target="_blank"><img src="/fcj-workshop-sieg/images/5-Workshop/5.3-Architecture/proposed-architecture.png" alt="Proposed upgrade architecture for AUREL (labels in Vietnamese)" style="max-width:100%; width:900px;"></a>
+
+- **API protection:** move from the HTTP API to a Regional REST API with AWS WAF (managed rules and rate-based rules); Cognito with MFA, scopes and the admin group.
+- **More reliable email:** DynamoDB writes an outbox record in the same transaction as the reservation; DynamoDB Streams triggers a Publisher Lambda that sends outbox events to SQS; an Email worker Lambda processes them idempotently and sends through SES; messages that exceed the retry limit go to a dead-letter queue. SES production access is needed.
+- **Operations:** CloudWatch dashboard and alarms (5xx, duration, queue age, dead-letter queue) notify operators through SNS to a verified email address.
+- **Deployment access and audit:** IAM Identity Center with MFA and temporary roles instead of everyday root use; a CloudTrail trail; CodeCommit, Amplify and SAM stay as they are.
+- **Design limits:** delivery is at-least-once, so duplicate sending must be prevented; there is no multi-Region disaster recovery.

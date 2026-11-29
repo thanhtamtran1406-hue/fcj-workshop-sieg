@@ -6,6 +6,9 @@ chapter: false
 pre: " <b> 5.2. </b> "
 ---
 
+### Sơ đồ kiến trúc AUREL
+Sơ đồ mô tả AUREL đang chạy ở Singapore (ap-southeast-1): website Next.js và BFF trên Amplify Hosting, API Gateway, Lambda, DynamoDB, S3 media, SES, Cognito và CloudWatch, cùng đường triển khai từ CodeCommit qua Amplify Build và CloudFormation/SAM. Các số từ 1 đến 7 theo thứ tự luồng chính.
+
 <a href="/fcj-workshop-sieg/images/5-Workshop/5.3-Architecture/architecture-vi.png" target="_blank"><img src="/fcj-workshop-sieg/images/5-Workshop/5.3-Architecture/architecture-vi.png" alt="Kiến trúc website AUREL trên AWS" style="max-width:100%; width:900px;"></a>
 
 **Luồng của khách**
@@ -31,4 +34,16 @@ pre: " <b> 5.2. </b> "
 | slots | ngày#giờ | Bộ đếm ghế, cập nhật có điều kiện |
 | limits | mã băm + khung thời gian | Bộ đếm yêu cầu, có TTL |
 
-**Luồng triển khai:** git push lên nhánh main của repository CodeCommit riêng tư kích hoạt Amplify build và phát hành frontend cùng BFF. Backend được triển khai riêng bằng CloudFormation; một bucket S3 riêng chứa gói Lambda. CloudWatch thu thập log và metrics.
+### Luồng triển khai
+Git push lên nhánh main của CodeCommit kích hoạt Amplify build và triển khai giao diện cùng Next.js BFF. Backend và hạ tầng được cập nhật riêng bằng AWS CLI với template SAM/CloudFormation. Bucket Artifacts chứa gói Lambda và tệp triển khai. Bucket Media phục vụ tệp tải lên từ ứng dụng.
+
+### Phương án phát triển
+Sơ đồ dưới đây là phương án nâng cấp đề xuất, chưa triển khai. Phương án giữ frontend và media hiện có, đồng thời tăng bảo vệ API, độ bền khi gửi email và khả năng vận hành.
+
+<a href="/fcj-workshop-sieg/images/5-Workshop/5.3-Architecture/proposed-architecture.png" target="_blank"><img src="/fcj-workshop-sieg/images/5-Workshop/5.3-Architecture/proposed-architecture.png" alt="Kiến trúc nâng cấp đề xuất của AUREL" style="max-width:100%; width:900px;"></a>
+
+- **Bảo vệ API:** chuyển từ HTTP API sang Regional REST API và gắn AWS WAF (managed rules và rate-based rules); Cognito bật MFA, scopes và nhóm admin.
+- **Gửi email bền hơn:** DynamoDB ghi bản ghi outbox cùng transaction với đặt bàn; DynamoDB Streams kích hoạt Lambda Publisher đưa event outbox vào SQS; Lambda Email worker xử lý idempotent và gửi qua SES; message vượt số lần thử được chuyển vào hàng đợi lỗi (DLQ). Cần SES production access.
+- **Vận hành:** CloudWatch dashboard và alarm (5xx, thời gian xử lý, tuổi message trong queue, DLQ) gửi cảnh báo qua SNS tới email đã xác minh.
+- **Quyền triển khai và audit:** IAM Identity Center có MFA và role tạm thay cho việc dùng root thường ngày; CloudTrail trail; CodeCommit, Amplify và SAM giữ nguyên.
+- **Giới hạn thiết kế:** gửi theo kiểu at-least-once nên cần chống gửi trùng; chưa có khôi phục thảm họa đa Region.
