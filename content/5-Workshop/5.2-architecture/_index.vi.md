@@ -9,7 +9,7 @@ pre: " <b> 5.2. </b> "
 ### Sơ đồ kiến trúc AUREL
 Sơ đồ mô tả AUREL đang chạy ở Singapore (ap-southeast-1): website Next.js và BFF trên Amplify Hosting, API Gateway, Lambda, DynamoDB, S3 media, SES, Cognito và CloudWatch, cùng đường triển khai từ CodeCommit qua Amplify Build và CloudFormation/SAM. Các số từ 1 đến 7 theo thứ tự luồng chính.
 
-<a href="/fcj-workshop-sieg/images/5-Workshop/5.3-Architecture/architecture-vi.png" target="_blank"><img src="/fcj-workshop-sieg/images/5-Workshop/5.3-Architecture/architecture-vi.png" alt="Kiến trúc website AUREL trên AWS" style="max-width:100%; width:900px;"></a>
+<a href="/fcj-workshop-sieg/images/5-Workshop/5.2-architecture/architecture-vi.png" target="_blank"><img src="/fcj-workshop-sieg/images/5-Workshop/5.2-architecture/architecture-vi.png" alt="Kiến trúc website AUREL trên AWS" style="max-width:100%; width:900px;"></a>
 
 **Luồng của khách**
 1. Trình duyệt tải trang, script, ảnh và font từ Amplify Hosting qua HTTPS.

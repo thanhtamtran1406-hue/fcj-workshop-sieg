@@ -9,7 +9,7 @@ pre: " <b> 5.2. </b> "
 ### AUREL architecture diagram
 The diagram shows AUREL as it runs in Singapore (ap-southeast-1): the Next.js site and BFF on Amplify Hosting, API Gateway, Lambda, DynamoDB, S3 media, SES, Cognito and CloudWatch, plus the deployment path from CodeCommit through Amplify Build and CloudFormation/SAM. The numbers 1 to 7 follow the main flow.
 
-<a href="/fcj-workshop-sieg/images/5-Workshop/5.3-Architecture/architecture-en.png" target="_blank"><img src="/fcj-workshop-sieg/images/5-Workshop/5.3-Architecture/architecture-en.png" alt="AUREL website architecture on AWS" style="max-width:100%; width:900px;"></a>
+<a href="/fcj-workshop-sieg/images/5-Workshop/5.2-architecture/architecture-en.png" target="_blank"><img src="/fcj-workshop-sieg/images/5-Workshop/5.2-architecture/architecture-en.png" alt="AUREL website architecture on AWS" style="max-width:100%; width:900px;"></a>
 
 **Visitor flow**
 1. The browser loads pages, scripts, images and fonts from Amplify Hosting over HTTPS.
