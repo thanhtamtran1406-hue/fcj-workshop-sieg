@@ -11,12 +11,11 @@ pre: " <b> 5.8. </b> "
 - **Trang admin:** <https://main.d2rkhtb7c0k5r7.amplifyapp.com/admin>
 - **Mã nguồn:** <https://github.com/ndthuy21/aurel-restaurant>
 
-Mật khẩu admin không công khai trong báo cáo; người trình bày tự đăng nhập trên thiết bị của mình. Tên món, giá, thương hiệu và địa chỉ là dữ liệu minh họa nên không nhập thông tin khách thật khi thử demo.
 
 ### Video demo
 <iframe width="720" height="405" src="https://www.youtube.com/embed/_Dpp0RJAG_w" title="AUREL demo video" allowfullscreen style="max-width:100%; border:0;"></iframe>
 
-[Xem trên YouTube](https://www.youtube.com/watch?v=_Dpp0RJAG_w) · Video nhóm FantasticFive "Dự án AWS Nhóm FantasticFive", do Huỳnh Trí Nhân đăng ngày 24/11/2026 (khoảng 4 phút 21 giây theo báo cáo của nhóm). Video minh họa các trang dành cho khách, form liên hệ và đặt bàn, cùng màn hình quản trị thực đơn.
+[Xem trên YouTube](https://www.youtube.com/watch?v=_Dpp0RJAG_w) · Video nhóm FantasticFive "Dự án AWS Nhóm FantasticFive", do Huỳnh Trí Nhân đăng. Video minh họa các trang khách, form liên hệ/đặt bàn và màn hình quản trị thực đơn AUREL.
 
 ### Kịch bản trình diễn gợi ý
 1. Nêu bài toán và mở sơ đồ kiến trúc.
