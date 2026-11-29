@@ -40,7 +40,7 @@ Git push lên nhánh main của CodeCommit kích hoạt Amplify build và triể
 ### Phương án phát triển
 Sơ đồ dưới đây là phương án nâng cấp đề xuất, chưa triển khai. Phương án giữ frontend và media hiện có, đồng thời tăng bảo vệ API, độ bền khi gửi email và khả năng vận hành.
 
-<a href="/fcj-workshop-sieg/images/5-Workshop/5.3-Architecture/proposed-architecture.png" target="_blank"><img src="/fcj-workshop-sieg/images/5-Workshop/5.3-Architecture/proposed-architecture.png" alt="Kiến trúc nâng cấp đề xuất của AUREL" style="max-width:100%; width:900px;"></a>
+<a href="/fcj-workshop-sieg/images/5-Workshop/5.2-architecture/proposed-architecture.png" target="_blank"><img src="/fcj-workshop-sieg/images/5-Workshop/5.2-architecture/proposed-architecture.png" alt="Kiến trúc nâng cấp đề xuất của AUREL" style="max-width:100%; width:900px;"></a>
 
 - **Bảo vệ API:** chuyển từ HTTP API sang Regional REST API và gắn AWS WAF (managed rules và rate-based rules); Cognito bật MFA, scopes và nhóm admin.
 - **Gửi email bền hơn:** DynamoDB ghi bản ghi outbox cùng transaction với đặt bàn; DynamoDB Streams kích hoạt Lambda Publisher đưa event outbox vào SQS; Lambda Email worker xử lý idempotent và gửi qua SES; message vượt số lần thử được chuyển vào hàng đợi lỗi (DLQ). Cần SES production access.

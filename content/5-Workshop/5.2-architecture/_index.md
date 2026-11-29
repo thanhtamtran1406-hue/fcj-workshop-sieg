@@ -40,7 +40,7 @@ A Git push to the main branch of CodeCommit triggers an Amplify build that publi
 ### Development option
 The diagram below is a proposed upgrade, not yet deployed. It keeps the current frontend and media, and adds API protection, more reliable email delivery and better operations.
 
-<a href="/fcj-workshop-sieg/images/5-Workshop/5.3-Architecture/proposed-architecture.png" target="_blank"><img src="/fcj-workshop-sieg/images/5-Workshop/5.3-Architecture/proposed-architecture.png" alt="Proposed upgrade architecture for AUREL (labels in Vietnamese)" style="max-width:100%; width:900px;"></a>
+<a href="/fcj-workshop-sieg/images/5-Workshop/5.2-architecture/proposed-architecture.png" target="_blank"><img src="/fcj-workshop-sieg/images/5-Workshop/5.2-architecture/proposed-architecture.png" alt="Proposed upgrade architecture for AUREL (labels in Vietnamese)" style="max-width:100%; width:900px;"></a>
 
 - **API protection:** move from the HTTP API to a Regional REST API with AWS WAF (managed rules and rate-based rules); Cognito with MFA, scopes and the admin group.
 - **More reliable email:** DynamoDB writes an outbox record in the same transaction as the reservation; DynamoDB Streams triggers a Publisher Lambda that sends outbox events to SQS; an Email worker Lambda processes them idempotently and sends through SES; messages that exceed the retry limit go to a dead-letter queue. SES production access is needed.

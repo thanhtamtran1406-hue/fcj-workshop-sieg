@@ -20,7 +20,7 @@ Nhà hàng nhỏ thường giới thiệu món trên mạng xã hội nhưng nh�
 Đặt bàn nằm rải rác ở nhiều kênh, khách không nhận được xác nhận tiếp nhận rõ ràng, và nhân viên sửa thực đơn thủ công. Giải pháp cung cấp một nơi để nhận yêu cầu, bảo vệ sức chứa, cập nhật thực đơn và quan sát hệ thống.
 
 ### 4. Kiến trúc giải pháp sơ bộ
-<a href="/fcj-workshop-sieg/images/5-Workshop/5.3-Architecture/architecture-vi.png" target="_blank"><img src="/fcj-workshop-sieg/images/5-Workshop/5.3-Architecture/architecture-vi.png" alt="Kiến trúc website AUREL trên AWS" style="max-width:100%; width:900px;"></a>
+<a href="/fcj-workshop-sieg/images/5-Workshop/5.2-architecture/architecture-vi.png" target="_blank"><img src="/fcj-workshop-sieg/images/5-Workshop/5.2-architecture/architecture-vi.png" alt="Kiến trúc website AUREL trên AWS" style="max-width:100%; width:900px;"></a>
 
 Khách tải website từ Amplify Hosting và gọi API Gateway cho thực đơn, đặt bàn, liên hệ. Đăng nhập admin đi qua Next.js BFF tới Cognito, và các yêu cầu admin qua JWT authorizer. Lambda lưu dữ liệu vào DynamoDB, gửi email tiếp nhận qua SES và giữ ảnh món trong bucket S3 riêng tư. CloudWatch thu thập log và metrics. Chi tiết xem mục 5.3.
 

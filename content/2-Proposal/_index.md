@@ -20,7 +20,7 @@ Small restaurants often show their dishes on social media but take bookings thro
 Reservations are spread over several channels, guests get no clear acknowledgement, and staff edit the menu manually. The solution gives one place to receive requests, protect seat capacity, update the menu and observe the system.
 
 ### 4. Preliminary solution architecture
-<a href="/fcj-workshop-sieg/images/5-Workshop/5.3-Architecture/architecture-en.png" target="_blank"><img src="/fcj-workshop-sieg/images/5-Workshop/5.3-Architecture/architecture-en.png" alt="AUREL website architecture on AWS" style="max-width:100%; width:900px;"></a>
+<a href="/fcj-workshop-sieg/images/5-Workshop/5.2-architecture/architecture-en.png" target="_blank"><img src="/fcj-workshop-sieg/images/5-Workshop/5.2-architecture/architecture-en.png" alt="AUREL website architecture on AWS" style="max-width:100%; width:900px;"></a>
 
 Visitors load the site from Amplify Hosting and call API Gateway for the menu, reservations and contact. Admin sign-in goes through the Next.js BFF to Cognito, and admin requests pass a JWT authorizer. Lambda stores data in DynamoDB, sends acknowledgement emails through SES and keeps dish photos in a private S3 bucket. CloudWatch collects logs and metrics. See section 5.3 for details.
 
