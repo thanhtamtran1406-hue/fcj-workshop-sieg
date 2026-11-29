@@ -7,13 +7,17 @@ pre: " <b> 7. </b> "
 ---
 
 **1. Cảm nhận về chương trình thực tập FCAJ**
-Chương trình được tổ chức bài bản và giúp mình bắt đầu với AWS một cách thực tế. Mình đã ôn lại kiến thức AWS cơ bản, IAM, quản lý chi phí, CloudTrail và GuardDuty, đồng thời cùng nhóm triển khai một ứng dụng serverless. Các sự kiện như AWS First Day Cloud, watch party và fireside chat với Dr. Werner Vogels giúp mình mở rộng góc nhìn về cloud và AI.
+
+Mình thấy chương trình khá hữu ích vì được học AWS từ kiến thức cơ bản rồi áp dụng vào dự án thực tế. Trong quá trình tham gia, mình có cơ hội tìm hiểu IAM, quản lý chi phí, CloudTrail và GuardDuty. Việc cùng nhóm triển khai ứng dụng serverless cũng giúp mình hiểu rõ hơn cách các dịch vụ AWS được kết hợp trong một dự án. Các buổi chia sẻ và sự kiện giúp mình biết thêm về cloud và AI.
 
 **2. Mức độ hài lòng**
-Rất hài lòng (Tốt).
+
+Hài lòng (Tốt).
 
 **3. Những điểm cần cải thiện**
-Thông báo lịch sự kiện và yêu cầu báo cáo sớm hơn sẽ giúp sinh viên sắp xếp thời gian tốt hơn.
+
+Mình nghĩ lịch sự kiện và yêu cầu báo cáo nên được thông báo sớm hơn để sinh viên chủ động sắp xếp thời gian. Ngoài ra, chương trình có thể bổ sung thêm các buổi hướng dẫn lab ngắn cho những bạn mới bắt đầu học AWS, giúp mọi người làm quen với dịch vụ trước khi tham gia dự án nhóm.
 
 **4. Có giới thiệu chương trình cho bạn bè không? Vì sao?**
-Có. Chương trình kết hợp tự học, sự kiện thực tế và dự án nhóm nên sinh viên có kinh nghiệm thực hành và một sản phẩm để giới thiệu.
+
+Có. Mình sẽ giới thiệu chương trình cho các bạn quan tâm đến Cloud Computing. Chương trình có tài liệu tự học, các sự kiện chia sẻ và dự án thực tế, giúp sinh viên vừa học kiến thức mới vừa có cơ hội thực hành.
