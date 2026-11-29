@@ -106,7 +106,7 @@
 {{ define "section-tree-nav" }} {{ $showvisitedlinks := .showvisitedlinks }} {{
 $currentNode := .currentnode }} {{ $currentFileUniqueID := "" }} {{ with
 $currentNode.File }}{{ $currentFileUniqueID = .UniqueID }}{{ end }} {{with
-.sect}} {{if and .IsSection (or (not .Params.hidden) $.showhidden)}} {{safeHTML
+.sect}} {{ $sectionPermalink := .RelPermalink }} {{if and .IsSection (or (not .Params.hidden) $.showhidden)}} {{safeHTML
 .Params.head}}
 <li
   data-nav-id="{{.RelPermalink}}"
@@ -130,12 +130,12 @@ $currentNode.File }}{{ $currentFileUniqueID = .UniqueID }}{{ end }} {{with
     $currentNode.Scratch.Set "pages" (.Pages | union .Sections) }} {{end}} {{
     $pages := ($currentNode.Scratch.Get "pages") }} {{if eq
     .Site.Params.ordersectionsby "title"}} {{ range $pages.ByTitle }} {{ if and
-    .Params.hidden (not $.showhidden) }} {{else}} {{ template "section-tree-nav"
+    .Params.hidden (not $.showhidden) }} {{else}} {{ if ne .RelPermalink $sectionPermalink }} {{ template "section-tree-nav"
     dict "sect" . "currentnode" $currentNode "showvisitedlinks"
-    $showvisitedlinks }} {{end}} {{ end }} {{else}} {{ range $pages.ByWeight }}
-    {{ if and .Params.hidden (not $.showhidden) }} {{else}} {{ template
+    $showvisitedlinks }} {{end}} {{end}} {{ end }} {{else}} {{ range $pages.ByWeight }}
+    {{ if and .Params.hidden (not $.showhidden) }} {{else}} {{ if ne .RelPermalink $sectionPermalink }} {{ template
     "section-tree-nav" dict "sect" . "currentnode" $currentNode
-    "showvisitedlinks" $showvisitedlinks }} {{end}} {{ end }} {{end}}
+    "showvisitedlinks" $showvisitedlinks }} {{end}} {{end}} {{ end }} {{end}}
   </ul>
   {{ end }}
 </li>
