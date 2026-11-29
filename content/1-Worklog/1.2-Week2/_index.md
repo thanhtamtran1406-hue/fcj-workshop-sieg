@@ -20,7 +20,7 @@ pre: " <b> 1.2. </b> "
 | 4 | - Study credentials and IAM roles<br>&emsp;+ Long-term access keys and temporary credentials | 23/09/2026 | 23/09/2026 | [IAM Best Practices](https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html)<br>[IAM Roles](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles.html) |
 | 5 | - Study least privilege and explicit deny | 24/09/2026 | 24/09/2026 | [IAM Policy Evaluation](https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_evaluation-logic_policy-eval-denyallow.html) |
 | 6 | - Outline Blog 1 on IAM | 25/09/2026 | 25/09/2026 | [IAM Best Practices](https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html) |
-| 7 | - Attend AWS First Day Cloud (floor 26 Bitexco) | 26/09/2026 | 26/09/2026 |  |
+| 7 | - Attend FCAJ Buildrathon 2026 Season 01 (floor 26 Bitexco) | 26/09/2026 | 26/09/2026 |  |
 
 ### Week 2 Achievements:
 
