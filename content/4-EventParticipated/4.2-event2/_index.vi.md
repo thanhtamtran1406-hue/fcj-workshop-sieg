@@ -15,7 +15,7 @@ pre: " <b> 4.2. </b> "
 Chia sẻ về kiến thức của các anh chị trong FCAJ team. Với góc nhìn của sinh viên An toàn thông tin, mình chú ý đến cách bảo mật được đặt trong các hệ thống cloud và AI, như kiểm soát truy cập và bảo vệ dữ liệu.
 
 ### Hình ảnh check-in
-<img src="/fcj-workshop-sieg/images/4-EventParticipated/4.2-event2/event2.jpg" alt="Ảnh tại AWS Cloud and AI Day - Watch Party" style="max-width:100%; width:600px;">
+<img src="/fcj-workshop-sieg/images/4-EventParticipated/4.2-Event2/event2.jpg" alt="Ảnh tại AWS Cloud and AI Day - Watch Party" style="max-width:100%; width:600px;">
 
 ### Bài học rút ra / đóng góp cá nhân
 Các kiến thức mới liên quan đến ngành nghề đang theo học. Mình nhận ra các nguyên tắc bảo mật cơ bản như quản lý danh tính, phân quyền và ghi log cần có trong mọi hệ thống cloud, gắn trực tiếp với những gì mình học ở ngành An toàn thông tin.
