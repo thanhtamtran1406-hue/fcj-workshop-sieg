@@ -14,17 +14,17 @@ Tóm tắt những gì mình đã làm mỗi tuần trong chương trình First 
 
 **Tuần 3:** [Sự kiện, Blog 1 và chi phí AWS](1.3-week3/)
 
-**Tuần 4:** [EC2, CloudTrail và GuardDuty](1.4-week4/)
+**Tuần 4:** [Blog 2, CloudTrail và GuardDuty](1.4-week4/)
 
-**Tuần 5:** [IAM Role, EBS và Blog 3](1.5-week5/)
+**Tuần 5:** [Hoàn thành Blog 3](1.5-week5/)
 
-**Tuần 6:** [S3 và tìm hiểu kiến trúc AUREL](1.6-week6/)
+**Tuần 6:** [Đăng blog và làm quen đề tài workshop](1.6-week6/)
 
-**Tuần 7:** [Event 2 và chạy thử dự án](1.7-week7/)
+**Tuần 7:** [Event 4 và chạy thử dự án](1.7-week7/)
 
 **Tuần 8:** [Triển khai AWS và website báo cáo](1.8-week8/)
 
-**Tuần 9:** [Hoàn thiện website báo cáo và Event 4](1.9-week9/)
+**Tuần 9:** [Hoàn thiện website báo cáo và Event 5](1.9-week9/)
 
 **Tuần 10:** [Hoàn thiện các phần còn lại](1.10-week10/)
 

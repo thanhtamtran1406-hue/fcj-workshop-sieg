@@ -1,21 +1,21 @@
 ---
-title: "AWS Cloud and AI Day Hanoi - Watch Party: Ho Chi Minh City"
-date: 2026-11-11
+title: "FCAJ Buildrathon 2026 Season 01"
+date: 2026-11-29
 weight: 1
 chapter: false
 pre: " <b> 4.1. </b> "
 ---
 
-- **Event name:** AWS Cloud and AI Day Hanoi - Watch Party: Ho Chi Minh City
-- **Time:** 09:00, 29/09/2026
+- **Event name:** FCAJ Buildrathon 2026 Season 01
+- **Time:** 09:00, 26/09/2026
 - **Location:** Floor 26, Bitexco Financial Tower, 02 Hai Trieu Street, Saigon Ward, Ho Chi Minh City
 - **Role:** Attendee
 
 ### Main Content
-Knowledge sharing by the senior members of the FCAJ team. From my view as an Information Assurance student, I paid attention to how security fits into cloud and AI work, such as access control and data protection.
+Practical AI Agent thinking: from laying the architectural foundation for a well-built bot to optimizing an AI Agent in an enterprise environment. The event also included dissecting difficult test problems together with experts and a chance to connect one-on-one with the HR team of CMC Global. From my view as an Information Assurance student, I paid attention to access control and data safety in the architecture of an AI Agent.
 
 ### Check-in Photo
-<img src="/fcj-workshop-sieg/images/4-EventParticipated/4.1-Event1/event1.jpg" alt="Photo at the AWS Cloud and AI Day watch party" style="max-width:100%; width:600px;">
+<img src="/fcj-workshop-sieg/images/4-EventParticipated/4.1-event1/event1.jpg" alt="Photo at FCAJ Buildrathon 2026 Season 01" style="max-width:100%; width:600px;">
 
 ### Lessons Learned / Personal Contribution
-New knowledge related to the field I am studying. I realized that basic security practices such as identity and access management, permissions and logging are needed in every cloud system, which links directly to what I learn in Information Assurance.
+Understanding how to lay the architectural foundation for an AI Agent and optimize it in a company setting, learning through real tests with experts. I learned that an enterprise AI Agent needs managed access and data protection, and the event helped me picture career opportunities by meeting the recruiting team.

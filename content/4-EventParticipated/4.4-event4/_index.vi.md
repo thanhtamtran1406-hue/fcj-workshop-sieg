@@ -1,21 +1,21 @@
 ---
-title: "FCAJ x FPTU: Cloud Mastery 1"
-date: 2026-11-15
+title: "Smart Plushies for Children"
+date: 2026-11-29
 weight: 4
 chapter: false
 pre: " <b> 4.4. </b> "
 ---
 
-- **Tên sự kiện:** FCAJ x FPTU: Cloud Mastery 1
-- **Thời gian:** 09:00, 14/11/2026
-- **Địa điểm:** Tầng 26, tòa nhà Bitexco, số 02 đường Hải Triều, phường Sài Gòn, thành phố Hồ Chí Minh
+- **Tên sự kiện:** Smart Plushies for Children
+- **Thời gian:** 09:00, 26/10/2026
+- **Địa điểm:** Tầng 36, tòa nhà Bitexco, số 02 đường Hải Triều, phường Sài Gòn, thành phố Hồ Chí Minh
 - **Vai trò tham gia:** Người tham dự
 
 ### Nội dung chính tiếp thu
-From production to consumption của phát triển AI và những điều đáng lưu tâm khi phát triển AI. Là sinh viên An toàn thông tin, mình tập trung vào bảo vệ dữ liệu, kiểm soát truy cập và việc sử dụng AI có trách nhiệm.
+Làm mô hình gấu nhồi bông thông minh phát ra âm thanh khi tác động. Là sinh viên An toàn thông tin, mình cũng nghĩ tới việc đồ chơi thông minh khi kết nối internet cần bảo vệ an toàn thiết bị và quyền riêng tư của trẻ em.
 
 ### Hình ảnh check-in
-<img src="/fcj-workshop-sieg/images/4-EventParticipated/4.4-Event4/event4.jpg" alt="Ảnh tại FCAJ x FPTU: Cloud Mastery 1" style="max-width:100%; width:600px;">
+<img src="/fcj-workshop-sieg/images/4-EventParticipated/4.4-event4/event4.jpg" alt="Ảnh tại sự kiện Smart Plushies for Children" style="max-width:100%; width:600px;">
 
 ### Bài học rút ra / đóng góp cá nhân
-Hiểu về phát triển AI từ production đến consumption và những điều cần lưu tâm khi phát triển AI. Mình học được cần cân nhắc bảo mật và quyền riêng tư của dữ liệu và mô hình trong suốt vòng đời, không chỉ lúc triển khai.
+Sử dụng Microsoft MakeCode để luyện tập cách tạo dựng mạch điện đơn giản và làm đồ chơi thông minh. Việc này giúp mình hình dung rõ cách thiết bị nhúng hoạt động, từ đó hiểu hơn về các rủi ro bảo mật IoT.

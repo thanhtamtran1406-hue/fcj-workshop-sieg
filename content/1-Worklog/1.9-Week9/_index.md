@@ -9,20 +9,20 @@ pre: " <b> 1.9. </b> "
 ### Week 9 Objectives:
 
 * Complete the report website content
-* Attend Event 4
+* Attend Event 5
 
 ### Tasks to be carried out this week:
 | Day | Task | Start Date | Completion Date | Reference Material |
 | --- | --- | --- | --- | --- |
-| 2 | - Finalize the workshop architecture diagram | 09/11/2026 | 09/11/2026 | [AUREL Repository](https://github.com/ndthuy21/aurel-restaurant) |
-| 3 | - Prepare the 3 blogs and diagrams for the website | 10/11/2026 | 10/11/2026 | [AWS Study Group](https://www.facebook.com/groups/awsstudygroupfcj) |
-| 4 | - Add the 3 blogs (Vietnamese and English) to the report website | 11/11/2026 | 11/11/2026 | [FCAJ Project Requirements](https://hcm-rules.awsfcaj.com/project/content) |
-| 5 | - Write the Workshop section on the report website | 12/11/2026 | 12/11/2026 | [AUREL Repository](https://github.com/ndthuy21/aurel-restaurant) |
-| 6 | - Add the architecture diagram (both languages) and remove old template pages | 13/11/2026 | 13/11/2026 | [AUREL Repository](https://github.com/ndthuy21/aurel-restaurant) |
+| 2 | - Finalize the workshop architecture diagram | 09/11/2026 | 09/11/2026 | [https://github.com/ndthuy21/aurel-restaurant](https://github.com/ndthuy21/aurel-restaurant) |
+| 3 | - Prepare the 3 blogs and diagrams for the website | 10/11/2026 | 10/11/2026 | [https://www.facebook.com/groups/awsstudygroupfcj](https://www.facebook.com/groups/awsstudygroupfcj) |
+| 4 | - Add the 3 blogs (Vietnamese and English) to the report website | 11/11/2026 | 11/11/2026 | [https://hcm-rules.awsfcaj.com/project/content](https://hcm-rules.awsfcaj.com/project/content) |
+| 5 | - Write the Workshop section on the report website | 12/11/2026 | 12/11/2026 | [https://github.com/ndthuy21/aurel-restaurant](https://github.com/ndthuy21/aurel-restaurant) |
+| 6 | - Add the architecture diagram (both languages) and remove old template pages | 13/11/2026 | 13/11/2026 | [https://github.com/ndthuy21/aurel-restaurant](https://github.com/ndthuy21/aurel-restaurant) |
 | 7 | - Attend FCAJ x FPTU: Cloud Mastery 1 (09:00, floor 26 Bitexco) | 14/11/2026 | 14/11/2026 |  |
-| Sun | - Add Event 4 to the report website | 15/11/2026 | 15/11/2026 | [FCAJ Project Requirements](https://hcm-rules.awsfcaj.com/project/content) |
+| Sun | - Add Event 5 to the report website | 15/11/2026 | 15/11/2026 | [https://hcm-rules.awsfcaj.com/project/content](https://hcm-rules.awsfcaj.com/project/content) |
 
 ### Week 9 Achievements:
 
-* Attended Event 4 (4 events in total)
+* Attended Event 5 (5 events in total)
 * The report website has the Blogs, Events and Workshop sections

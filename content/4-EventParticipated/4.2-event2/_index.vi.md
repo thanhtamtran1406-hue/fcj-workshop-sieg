@@ -1,21 +1,21 @@
 ---
-title: "Smart Plushies for Children"
-date: 2026-11-11
+title: "AWS Cloud and AI Day Hanoi - Watch Party: Ho Chi Minh City"
+date: 2026-11-29
 weight: 2
 chapter: false
 pre: " <b> 4.2. </b> "
 ---
 
-- **Tên sự kiện:** Smart Plushies for Children
-- **Thời gian:** 09:00, 26/10/2026
-- **Địa điểm:** Tầng 36, tòa nhà Bitexco, số 02 đường Hải Triều, phường Sài Gòn, thành phố Hồ Chí Minh
+- **Tên sự kiện:** AWS Cloud and AI Day Hanoi - Watch Party: Ho Chi Minh City
+- **Thời gian:** 09:00, 29/09/2026
+- **Địa điểm:** Tầng 26, tòa nhà Bitexco, số 02 đường Hải Triều, phường Sài Gòn, thành phố Hồ Chí Minh
 - **Vai trò tham gia:** Người tham dự
 
 ### Nội dung chính tiếp thu
-Làm mô hình gấu nhồi bông thông minh phát ra âm thanh khi tác động. Là sinh viên An toàn thông tin, mình cũng nghĩ tới việc đồ chơi thông minh khi kết nối internet cần bảo vệ an toàn thiết bị và quyền riêng tư của trẻ em.
+Chia sẻ về kiến thức của các anh chị trong FCAJ team. Với góc nhìn của sinh viên An toàn thông tin, mình chú ý đến cách bảo mật được đặt trong các hệ thống cloud và AI, như kiểm soát truy cập và bảo vệ dữ liệu.
 
 ### Hình ảnh check-in
-<img src="/fcj-workshop-sieg/images/4-EventParticipated/4.2-Event2/event2.jpg" alt="Ảnh tại sự kiện Smart Plushies for Children" style="max-width:100%; width:600px;">
+<img src="/fcj-workshop-sieg/images/4-EventParticipated/4.2-event2/event2.jpg" alt="Ảnh tại AWS Cloud and AI Day - Watch Party" style="max-width:100%; width:600px;">
 
 ### Bài học rút ra / đóng góp cá nhân
-Sử dụng Microsoft MakeCode để luyện tập cách tạo dựng mạch điện đơn giản và làm đồ chơi thông minh. Việc này giúp mình hình dung rõ cách thiết bị nhúng hoạt động, từ đó hiểu hơn về các rủi ro bảo mật IoT.
+Các kiến thức mới liên quan đến ngành nghề đang theo học. Mình nhận ra các nguyên tắc bảo mật cơ bản như quản lý danh tính, phân quyền và ghi log cần có trong mọi hệ thống cloud, gắn trực tiếp với những gì mình học ở ngành An toàn thông tin.

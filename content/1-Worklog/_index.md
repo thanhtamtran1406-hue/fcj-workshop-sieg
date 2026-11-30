@@ -14,17 +14,17 @@ Summary of what I did each week of the First Cloud AI Journey program, how I did
 
 **Week 3:** [Events, Blog 1 and AWS cost](1.3-week3/)
 
-**Week 4:** [EC2, CloudTrail and GuardDuty](1.4-week4/)
+**Week 4:** [Blog 2, CloudTrail and GuardDuty](1.4-week4/)
 
-**Week 5:** [IAM Role, EBS and Blog 3](1.5-week5/)
+**Week 5:** [Completing Blog 3](1.5-week5/)
 
-**Week 6:** [S3 and exploring AUREL architecture](1.6-week6/)
+**Week 6:** [Posting blogs and getting to know the workshop topic](1.6-week6/)
 
-**Week 7:** [Event 2 and running the project](1.7-week7/)
+**Week 7:** [Event 4 and running the project](1.7-week7/)
 
 **Week 8:** [AWS deployment and the report website](1.8-week8/)
 
-**Week 9:** [Finalizing the report website and Event 4](1.9-week9/)
+**Week 9:** [Finalizing the report website and Event 5](1.9-week9/)
 
 **Week 10:** [Completing the remaining sections](1.10-week10/)
 
