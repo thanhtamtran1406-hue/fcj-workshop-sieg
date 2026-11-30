@@ -15,7 +15,7 @@ pre: " <b> 4.4. </b> "
 Làm mô hình gấu nhồi bông thông minh phát ra âm thanh khi tác động. Là sinh viên An toàn thông tin, mình cũng nghĩ tới việc đồ chơi thông minh khi kết nối internet cần bảo vệ an toàn thiết bị và quyền riêng tư của trẻ em.
 
 ### Hình ảnh check-in
-<img src="/fcj-workshop-sieg/images/4-EventParticipated/4.4-event4/event4.jpg" alt="Ảnh tại sự kiện Smart Plushies for Children" style="max-width:100%; width:600px;">
+<img src="/fcj-workshop-sieg/images/4-EventParticipated/4.4-Event4/event4.jpg" alt="Ảnh tại sự kiện Smart Plushies for Children" style="max-width:100%; width:600px;">
 
 ### Bài học rút ra / đóng góp cá nhân
 Sử dụng Microsoft MakeCode để luyện tập cách tạo dựng mạch điện đơn giản và làm đồ chơi thông minh. Việc này giúp mình hình dung rõ cách thiết bị nhúng hoạt động, từ đó hiểu hơn về các rủi ro bảo mật IoT.
